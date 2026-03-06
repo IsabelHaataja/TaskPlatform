@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="src/TaskPlatform.Api/TaskPlatform.Api.csproj" />
+  <Project Path="src/TaskPlatform.Application/TaskPlatform.Application.csproj" />
+  <Project Path="src/TaskPlatform.Domain/TaskPlatform.Domain.csproj" />
+  <Project Path="src/TaskPlatform.Infrastructure/TaskPlatform.Infrastructure.csproj" />
+  <Project Path="src/TaskPlatform.Worker/TaskPlatform.Worker.csproj" />
+</Solution>
